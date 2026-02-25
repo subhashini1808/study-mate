@@ -24,13 +24,13 @@ const AvailableRooms = () => {
       q,
       (snapshot) => {
         const now = new Date();
-
-        const roomsList = snapshot.docs
+const roomsList = snapshot.docs
           .map((doc) => {
             const data = doc.data();
 
             let convertedTime = null;
 
+        
             if (data.studyTime) {
               if (typeof data.studyTime.toDate === "function") {
                 convertedTime = data.studyTime.toDate();
@@ -46,10 +46,10 @@ const AvailableRooms = () => {
             };
           })
           .filter(
-            (room) =>
-              room.studyTime &&
-              !isNaN(room.studyTime.getTime()) &&
-              room.studyTime.getTime() >= now.getTime() - 60000
+          (room) =>
+           room.studyTime &&
+         !isNaN(room.studyTime.getTime()) &&
+          room.studyTime.getTime() >= now.getTime() - 7200000
           )
           .sort((a, b) => a.studyTime - b.studyTime); // Ensure correct order
 
