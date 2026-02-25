@@ -1,0 +1,32 @@
+.study-rooms-page {
+    padding: 2rem;
+    background: #f2f6ff;
+    min-height: 100vh;
+}
+
+.room-creation {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.room-creation input {
+    padding: 0.6rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.room-creation button {
+    padding: 0.6rem 1.2rem;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.room-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}

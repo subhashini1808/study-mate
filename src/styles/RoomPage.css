@@ -1,0 +1,109 @@
+/* Remove default spacing */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================= */
+/* PASSWORD PAGE (CENTER CARD)  */
+/* ============================= */
+
+.room-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.room-card {
+  background: #ffffff;
+  padding: 45px 35px;
+  width: 380px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.room-card h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #1f2937;
+}
+
+/* Text */
+.room-card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+/* Input */
+.room-card input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Green Button */
+.join-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  background-color: #16a34a;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.join-btn:hover {
+  background-color: #15803d;
+}
+
+/* Error */
+.error-text {
+  margin-top: 12px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+/* ============================= */
+/* INSIDE ROOM PAGE (FULL WIDTH)*/
+/* ============================= */
+
+.room-container {
+  min-height: 100vh;
+  padding: 40px 60px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+
+  /* IMPORTANT: NO CENTER ALIGNMENT */
+  display: block;   /* 🔥 FIXED */
+}
+
+/* Room Title */
+.room-container h2 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Room Info */
+.room-container p {
+  color: #f3f4f6;
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+/* Study Tools Section */
+.room-container > div {
+  width: 100%;
+  margin-top: 30px;
+}

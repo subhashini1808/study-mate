@@ -1,0 +1,26 @@
+.shared-notes {
+    flex: 1;
+    min-width: 300px;
+    height: 400px;
+    background-color: #f9f9f9;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+}
+
+.shared-notes h4 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.shared-notes textarea {
+    flex: 1;
+    border: 1px solid #bbb;
+    padding: 0.5rem;
+    border-radius: 8px;
+    resize: none;
+    font-size: 1rem;
+    background: #fff;
+}

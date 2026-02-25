@@ -1,0 +1,98 @@
+.home {
+    height: 100vh;
+    background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #1a1a2e);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.hero-box {
+    background: linear-gradient(135deg, #ff6ec4, #7873f5, #4a00e0, #8e2de2);
+    background-size: 300% 300%;
+    animation: boxGradient 8s ease infinite;
+    color: #fff;
+    padding: 3rem;
+    border-radius: 20px;
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes boxGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.hero-box::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -20%;
+    width: 140%;
+    height: 140%;
+    background: inherit;
+    filter: blur(50px);
+    z-index: -1;
+    opacity: 0.7;
+}
+
+.highlight {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.btn {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    margin: 0 0.5rem;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.primary {
+    background-color: #ffffff;
+    color: #4a00e0;
+}
+
+.primary:hover {
+    background-color: #f0f0f0;
+}
+
+.secondary {
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+}
+
+.secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}

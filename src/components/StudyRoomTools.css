@@ -1,0 +1,66 @@
+.studyroom-tools {
+  margin-top: 1.5rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative;
+}
+
+.tool-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.6rem;
+  background: #f3f4f6;
+}
+
+.tool-tabs button {
+  border: none;
+  padding: 0.45rem 0.8rem;
+  border-radius: 20px;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.tool-tabs button.active {
+  background: #4a00e0;
+  color: white;
+}
+
+.tool-content {
+  height: 360px;
+  padding: 0.8rem;
+  overflow: auto;
+}
+
+.tool-content > * {
+  height: 100%;
+}
+
+.tool-content iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .tool-content {
+    height: 260px;
+  }
+}
+
+.active-members {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #4a00e0;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}

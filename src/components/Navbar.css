@@ -1,0 +1,99 @@
+/* Navbar.css */
+
+.navbar {
+    width: 100%;
+    background: linear-gradient(90deg, #4a00e0, #8e2de2);
+    color: white;
+    padding: 0.7rem 1.5rem; /* ⬅ reduced height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.logo h1 {
+    font-size: 1.6rem; /* ⬅ smaller */
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem; /* ⬅ tighter */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background-color: #fff;
+    transition: width 0.25s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.login-btn {
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    color: white;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px;
+    transition: all 0.25s ease;
+    font-size: 0.9rem;
+}
+
+.login-btn:hover {
+    background-color: #ffffff;
+    color: #4a00e0;
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+    .nav-links {
+        position: fixed;
+        top: 56px;
+        right: 0;
+        left: 0;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.6rem;
+        background: rgba(74, 0, 224, 0.95);
+        padding: 0.6rem;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+}

@@ -1,0 +1,134 @@
+.settings-page {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: #ffffffee;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", sans-serif;
+    animation: fadeIn 0.5s ease;
+}
+
+.settings-page .secondary,
+.settings-page .danger {
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.settings-page h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #4a00e0;
+}
+
+.settings-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.settings-page label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #333;
+}
+
+.settings-page input {
+    padding: 0.8rem 1rem;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    transition: border 0.3s ease;
+}
+
+.settings-page input:focus {
+    border-color: #4a00e0;
+    outline: none;
+}
+
+.settings-page button {
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+/* Primary update button */
+
+.settings-page button[type="submit"] {
+    background: #4a00e0;
+    color: white;
+}
+
+.settings-page button[type="submit"]:hover {
+    background: #3600a0;
+}
+
+
+/* Secondary action buttons */
+
+.settings-page .secondary {
+    background: #e0e0e0;
+    color: #333;
+    margin-top: 1rem;
+}
+
+.settings-page .secondary:hover {
+    background: #c0c0c0;
+}
+
+
+/* Dangerous action */
+
+.settings-page .danger {
+    background: #ff4d4f;
+    color: white;
+    margin-top: 1.5rem;
+}
+
+.settings-page .danger:hover {
+    background: #d9363e;
+}
+
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Success popup inside card */
+.success-popup {
+  background: #4caf50;
+  color: white;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 500;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

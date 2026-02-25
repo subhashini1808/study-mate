@@ -1,0 +1,48 @@
+.chat-box {
+    flex: 1;
+    min-width: 300px;
+    max-height: 400px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    background-color: #f7f7f7;
+}
+
+.chat-message {
+    margin-bottom: 0.8rem;
+}
+
+.chat-message strong {
+    color: #4caf50;
+}
+
+.chat-input {
+    display: flex;
+    border-top: 1px solid #ccc;
+    padding: 0.5rem;
+}
+
+.chat-input input {
+    flex: 1;
+    border: none;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.chat-input button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
